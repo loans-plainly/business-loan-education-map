@@ -1,0 +1,11 @@
+{
+  "name": "business-loan-education-map",
+  "description": "Business loan basics, documentation, repayment estimates, and borrowing differences from Loans Plainly.",
+  "aboutUrl": "https://www.loansplainly.com",
+  "topics": [
+    "business-loans",
+    "loan-education",
+    "loan-documents",
+    "loansplainly"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "website": [
+    {
+      "url": "https://www.loansplainly.com/loans/business",
+      "anchor": "business loan guide on Loans Plainly",
+      "path": "/loans/business"
+    },
+    {
+      "url": "https://www.loansplainly.com/calculators/business-loan",
+      "anchor": "Loans Plainly business loan calculator",
+      "path": "/calculators/business-loan"
+    },
+    {
+      "url": "https://www.loansplainly.com/guides/loan-requirements",
+      "anchor": "Loans Plainly loan requirements guide",
+      "path": "/guides/loan-requirements"
+    },
+    {
+      "url": "https://www.loansplainly.com/guides/loan-documents",
+      "anchor": "Loans Plainly loan documents guide",
+      "path": "/guides/loan-documents"
+    }
+  ],
+  "github": [
+    {
+      "url": "https://github.com/loans-plainly/loans-plainly-resources",
+      "anchor": "central hub"
+    },
+    {
+      "url": "https://github.com/loans-plainly/loan-application-prep-kit",
+      "anchor": "loan-application-prep-kit"
+    },
+    {
+      "url": "https://github.com/loans-plainly/loan-calculator-resource-map",
+      "anchor": "loan-calculator-resource-map"
+    }
+  ],
+  "official": []
+}
